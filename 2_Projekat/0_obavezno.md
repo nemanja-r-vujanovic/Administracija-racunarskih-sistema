@@ -33,5 +33,7 @@
 ```bash
 sudo passwd "$USER"
 sudo mkdir -p "/etc/ssh/"
+sudo rm "/etc/ssh/sshd_config"
+echo "PasswordAuthentication yes" | sudo tee -a "/etc/ssh/sshd_config"
 echo "Subsystem sftp /usr/lib/openssh/sftp-server" | sudo tee -a "/etc/ssh/sshd_config"
 ```
