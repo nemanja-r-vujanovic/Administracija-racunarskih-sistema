@@ -32,8 +32,8 @@
 ### 3.2. Otkucajte sledeće:
 ```bash
 sudo useradd -m -s "/bin/bash" "ImePrezime"
-sudo passwd "ImePrezime" # Unesite istu lozinku dva puta
 sudo usermod -a -G "sudo" "ImePrezime"
+sudo passwd "ImePrezime" # Unesite istu lozinku dva puta
 lxqt-leave --logout      # Kliknite na Yes
 ```
 ### 3.3. Ulogujte se sa prethodno kreiranim korisničkim nalogom → Try Lubuntu.
