@@ -1,5 +1,5 @@
 # Obavezni koraci pre izrade projekta
-# Za izradu projekta dozvoljeno je koristiti ovo uputstvo, i to samo u štampanom obliku
+# Za izradu projekta dozvoljeno je koristiti ovo uputstvo, i to samo u papirnom obliku
 
 * Skraćenice korišćenje u tekstu:
 * USB fleš memorija → fleš
@@ -7,8 +7,8 @@
 
 ## 1. Kreiranje butabilnog fleša
 ### 1.1. Preuzmite Lubuntu (link: https://lubuntu.me/downloads/, kliknite na Desktop 64-bit);
-### 1.2. Priključite fleš od 8 GB (možda može i sa 4 GB) u USB port;
-### 1.3. Preuzmite Ventoy (link: https://sourceforge.net/projects/ventoy/files/, kliknite na ventoy-*-windows.zip);
+### 1.2. Preuzmite Ventoy (link: https://sourceforge.net/projects/ventoy/files/, kliknite na ventoy-*-windows.zip);
+### 1.3. Priključite fleš od 8 GB (možda može i sa 4 GB) u USB port;
 ### 1.4. Raspakujte Ventoy ZIP arhivu;
 ### 1.5. Pokrenite Ventoy2Disk.exe;
 ### 1.6. Kliknite na Install → Yes → Yes → OK → Minimizujte (**ne zatvarajte**) Ventoy;
