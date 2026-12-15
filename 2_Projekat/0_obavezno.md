@@ -27,13 +27,29 @@
 ### 2.8. Kliknite na Try Lubuntu;
 ### 2.9. Sačekajte da se Lubuntu Live startuje.
 
-## 3. Podešavanje SSH i SFTP konekcije
+## 3. Dodavanje korisničkog naloga
 ### 3.1. Pokrenite terminal (Ctrl + Alt + T);
 ### 3.2. Otkucajte sledeće:
 ```bash
-sudo passwd "$USER"
+sudo useradd -m -s "/bin/bash" "ImePrezime"
+sudo passwd "ImePrezime" # Unesite istu lozinku dva puta
+sudo usermod -a -G "sudo" "ImePrezime"
+lxqt-leave --logout      # Kliknite na Yes
+```
+### 3.3. Ulogujte se sa prethodno kreiranim korisničkim nalogom → Try Lubuntu.
+
+## 4. Podešavanje SSH i SFTP konekcije
+### 4.1. Pokrenite terminal (Ctrl + Alt + T);
+### 4.2. Otkucajte sledeće:
+```bash
 sudo mkdir -p "/etc/ssh/"
 sudo rm "/etc/ssh/sshd_config"
 echo "PasswordAuthentication yes" | sudo tee -a "/etc/ssh/sshd_config"
 echo "Subsystem sftp /usr/lib/openssh/sftp-server" | sudo tee -a "/etc/ssh/sshd_config"
 ```
+### 4.3. Prilikom instalacije OpenSSH paketa, odaberite opciju "Keep the local version currently installed" (ili unesite broj 2 dva puta, u zavisnosti od toga šta se prikaže).
+
+## 5. Opciona podešavanja → Start Menu (donji levi ugao)
+### 5.1. XScreenSaver Settings → Display Modes → Mode: Disable Screen Saver;
+### 5.2. Keyboard and Mouse → Keyboard Layout → Add → Keyboard layout: Serbian → Variant: Serbian (Latin, with guillemets) → OK, Keys to change layout: Alt + Shift, Apply → OK;
+### 5.3. QTerminal → View → Keyboard Cursor Shape: IBeamCursor, uvećavanje fonta: Ctrl + +, smanjivanje fonta: Ctrl + -.
