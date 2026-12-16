@@ -23,7 +23,7 @@
 ### 2.4. U UEFI BIOS interfejsu pređite u tab Boot;
 ### 2.5. Podesite Boot Option #1 na UEFI fleš;
 ### 2.6. Pritisnite F10 na tastaturi;
-### 2.7. Pritisnite Enter 3x;
+### 2.7. Pritisnite Enter 4x;
 ### 2.8. Kliknite na Try Lubuntu;
 ### 2.9. Sačekajte da se Lubuntu Live startuje.
 
@@ -43,7 +43,7 @@ lxqt-leave --logout      # Kliknite na Yes
 ### 4.2. Otkucajte sledeće:
 ```bash
 sudo mkdir -p "/etc/ssh/"
-sudo rm "/etc/ssh/sshd_config"
+sudo rm -f "/etc/ssh/sshd_config"
 echo "PasswordAuthentication yes" | sudo tee -a "/etc/ssh/sshd_config"
 echo "Subsystem sftp /usr/lib/openssh/sftp-server" | sudo tee -a "/etc/ssh/sshd_config"
 ```
