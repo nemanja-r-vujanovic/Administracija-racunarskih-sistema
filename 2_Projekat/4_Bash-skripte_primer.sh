@@ -58,6 +58,12 @@ while (( 1 )); do
 	echo -n "Odaberite opciju iz menija: "
 	read opcija
 
+	if (( opcija < 0 || opcija > 4 )); then
+		echo -e "\nOdabrali ste opciju van opsega (0-4)!"
+		echo "Proverite unos i pokusajte ponovo."
+		continue
+	fi
+
 	if (( opcija == 0 )); then
 		echo -e "\nEnde!"
 		break
@@ -80,9 +86,5 @@ while (( 1 )); do
 
 	elif (( opcija == 4 )); then
 		podeli "$unos1" "$unos2"
-
-	else
-		echo -e "\nOdabrali ste opciju van opsega (0-4)!"
-		echo "Proverite unos i pokusajte ponovo."
 	fi
 done
